@@ -2,9 +2,9 @@ import sbt._
 
 object AppDependencies {
 
-  private val hmrcMongoVersion = "2.13.0"
+  private val hmrcMongoVersion = "2.15.0"
   private val playSuffix       = "-play-30"
-  private val bootstrapVersion = "10.7.0"
+  private val bootstrapVersion = "10.10.0"
 
   val compile = Seq(
   "uk.gov.hmrc"         %% s"bootstrap-backend$playSuffix" % bootstrapVersion,
